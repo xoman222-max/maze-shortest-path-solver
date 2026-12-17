@@ -1,4 +1,4 @@
-"""Fastest Python 3.13 maze shortest-path solver.
+"""Fastest Python 3.13 maze shortest-path solver (density-routed hybrid).
 
 Reads the one input file in MAKEFUN_INPUT_DIR (default /input), which holds
 several grid mazes separated by one empty line, and writes one answer line
